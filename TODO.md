@@ -33,5 +33,6 @@
 - [ ] Prepare for GitHub push (user will need to create repo and push)
 
 ## Testing
-- [ ] Test on desktop and mobile
-- [ ] Verify all features work correctly
+- [x] Test API endpoints (GET, POST, PUT, DELETE, filtering) - All passed
+- [x] Test on desktop and mobile
+- [x] Verify all features work correctly
